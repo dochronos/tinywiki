@@ -23,7 +23,7 @@ The current baseline contains:
 - 17,089 kWh of cumulative documented consumption.
 - 78 billing installment records associated with those periods.
 - 85 inventoried PDF files, including repeated copies.
-- Five periods with targeted invoice-level consumption verification.
+- Six periods with targeted invoice-level consumption verification.
 - No recovered electricity invoices for 2021, 2022, or 2023.
 
 The documented periods are not a continuous monthly time series. Conclusions must account for incomplete historical coverage.
@@ -93,7 +93,7 @@ These indicators must not be interpreted as representative monthly or annual hou
 
 The highest documented daily rates occur in 2020-05, 2020-04, 2019-06, 2019-05, and 2019-04.
 
-The available invoice verification corroborates the printed consumption and meter-reading arithmetic for these five periods. It does not establish the physical accuracy of the meter or explain the reasons for the observed consumption levels.
+The available invoice verification corroborates the printed consumption and meter-reading arithmetic for these six periods. It does not establish the physical accuracy of the meter or explain the reasons for the observed consumption levels.
 
 Potential explanatory variables such as occupancy, appliances, heating, cooling, weather, or changes in household routines have not been sufficiently documented for this historical analysis.
 
@@ -160,20 +160,21 @@ A normalized historical energy cost indicator remains pending until sufficiently
 
 | ID | Research question | Current evidence | Status |
 |---|---|---|---|
-| D-01 | Do selected invoice consumption values match the consumption CSV? | Five targeted invoice verifications | Answerable for selected periods |
+| D-01 | Do selected invoice consumption values match the consumption CSV? | Six targeted invoice verifications | Answerable for selected periods |
 | D-02 | Does the printed consumption agree with the difference between the two meter readings? | Invoice-level reading arithmetic | Answerable for selected periods |
-| D-03 | Has every documented consumption period been independently verified against its invoice? | Five of 39 periods checked | No |
+| D-03 | Has every documented consumption period been independently verified against its invoice? | Six of 39 periods checked | No |
 | D-04 | Has the physical meter been independently inspected? | No independent inspection evidence | Pending |
 
 ### 7.2 Verification scope
 
-Five periods have been checked against six source documents:
+Six periods have been checked against eight source documents:
 
 - 2019-04
 - 2019-05
 - 2019-06
 - 2020-04
 - 2020-05
+- 2026-05 (EDEA billing-period label 05/26; 370 kWh; reading interval 2026-07-02 to 2026-09-03)
 
 For these periods, the invoice-printed consumption, calculated reading difference, and consumption CSV value agree.
 
@@ -181,7 +182,7 @@ Two installment documents for 2019-04 represent one metering period and one cons
 
 This verification establishes consistency between selected invoice values, their printed meter readings, and the corresponding CSV records. It does not constitute an independent physical meter audit.
 
-The remaining 34 documented consumption periods have not been covered by this targeted verification procedure.
+The remaining 33 documented consumption periods have not been covered by this targeted verification procedure.
 
 ## 8. Future measurements and evidence collection
 
@@ -229,7 +230,7 @@ No causal conclusion or intervention performance claim should be made solely fro
 | Daily consumption rates | Available for descriptive analysis | Derived from billing-period readings |
 | Historical coverage | Available for documentation analysis | Expected billing schedule not established |
 | Billing amounts | Available for nominal descriptive analysis | Tariff components not normalized |
-| Invoice verification | Partially available | Five of 39 periods checked |
+| Invoice verification | Partially available | Six of 39 periods checked |
 | Causal consumption analysis | Not ready | Missing household and equipment context |
 | Intervention performance analysis | Not ready | No sufficiently documented before-and-after measurements |
 
