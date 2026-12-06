@@ -1,4 +1,4 @@
-# Evidence Matrix — Case Study #001
+﻿# Evidence Matrix — Case Study #001
 
 - **Project:** TinyWiki — Case Study #001
 - **Sprint:** 45
@@ -57,9 +57,9 @@ An empty field must never be interpreted as zero consumption, zero cost, or abse
 | Dimension | Variables and evidence required | Evidence currently identified | Initial status | Main limitations |
 |---|---|---|---|---|
 | Electricity | Utility bills, billing periods, meter readings, grid consumption, tariff components, payment records | EDEA historical records, consumption dataset, billing dataset, document inventory, and targeted invoice verification | Partially documented | 39 documented consumption periods; 6 selected periods verified through invoice consumption and printed meter-reading arithmetic. Historical coverage is incomplete. |
-| Gas | Service availability, utility bills, meter readings, billing periods, consumption, tariff components, and payment records | No property-specific gas evidence identified in the inspected repository | Pending evidence | Service availability, consumption history, equipment, and billing conditions have not been established. |
-| Water supply | Service availability, water bills, meter readings, billing periods, consumption, and alternative supply records where applicable | No property-specific water supply evidence identified in the inspected repository | Pending evidence | Connection status, consumption history, measurement method, and alternative supply arrangements remain unknown. |
-| Sanitation and wastewater | Sewer connection, service documentation, wastewater arrangements, relevant infrastructure, and maintenance records | No property-specific sanitation evidence identified in the inspected repository | Pending evidence | Connection status and wastewater management arrangements have not been documented. |
+| Gas | Utility bills, meter readings, billing periods, consumption calculations, tariff components, and payment records | Camuzzi invoices covering six selected billing periods, including previous-meter records, a meter-transition period, and preliminary records from the replacement meter | Partially documented | Previous-meter readings are unreliable for quantitative reconstruction. The transition period is kept separate. The replacement-meter series remains preliminary and requires further validation. |
+| Water supply | Utility bills, billing periods, tariff structure, meter readings, physical consumption, and alternative supply records where applicable | Twelve OSSE invoices covering January–December 2026, with a fixed monthly tariff for the documented service | Partially documented | The reviewed invoices contain no meter readings or billed volume in m³. Physical water consumption cannot be established from these records. |
+| Sanitation and wastewater | Sewer and stormwater service documentation, wastewater arrangements, relevant infrastructure, and maintenance records | OSSE invoices include sewer and stormwater-related billing concepts | Partially documented | Billing concepts do not establish infrastructure configuration, wastewater volumes, discharge characteristics, or management arrangements. |
 
 ### 4.2 Household and building characteristics
 
@@ -80,7 +80,9 @@ An empty field must never be interpreted as zero consumption, zero cost, or abse
 | Energy storage | Storage technology, usable capacity, charge/discharge records, operating conditions, and maintenance | No property-specific storage records identified | Pending evidence | Storage capacity and operating performance are unknown. |
 | Water autonomy and reuse | Rainwater collection, storage capacity, alternative supply, reuse systems, measurements, and maintenance | No property-specific system records identified | Pending evidence | Alternative water sources and reuse contributions have not been documented. |
 
-## 5. Existing electricity evidence
+## 5. Existing resource evidence
+
+### 5.1 Electricity evidence
 
 The electricity dimension currently has the most developed documentary baseline.
 
@@ -99,6 +101,38 @@ The historical dataset also contains chronological gaps. Missing periods must no
 EDEA invoice amounts remain nominal historical values. The available evidence does not establish a consistently comparable effective electricity cost per kWh.
 
 The electricity baseline is therefore suitable for limited historical analysis, but not for complete household energy characterization or causal assessment of efficiency interventions.
+
+### 5.2 Gas evidence
+
+The gas evidence currently consists of six selected Camuzzi billing periods documented through twelve installment invoices.
+
+The records must be interpreted in three distinct groups:
+
+- **Previous meter:** Historical readings are retained as documentary evidence, but excluded from quantitative consumption indicators because repeated unchanged readings and reported meter problems make the series unreliable. Zero billed consumption must not be interpreted as zero actual consumption.
+- **Meter-transition period:** The billing period containing the replacement of the previous meter is kept separate because it includes records from both meters. It is excluded from the regular replacement-meter series pending further validation.
+- **Replacement meter:** The two subsequent reviewed billing periods provide a preliminary starting point for a new gas-consumption series. More consecutive observations are required before establishing a reliable trend.
+
+Camuzzi's consumption calculation is assessed separately from the utility-reported historical consumption and the individual installment values. Small differences between these figures are preserved as documented discrepancies rather than silently corrected.
+
+Installment invoices represent billing components for the same consumption period, not separate consumption observations. Invoice issuance does not establish payment.
+
+The detailed verification record is maintained separately from this public evidence matrix. Meter identifiers, individual readings, and detailed household consumption values are not reproduced here.
+
+### 5.3 Water supply and sanitation evidence
+
+The reviewed OSSE documentation consists of twelve monthly invoices covering January through December 2026.
+
+The invoices identify a fixed monthly tariff and include billed concepts related to water service, sewer service, and stormwater drainage.
+
+The available documentation supports the following conclusions:
+
+- A documentary record of monthly OSSE billing is available for the reviewed year.
+- The invoices do not provide meter readings or physical water volume in cubic metres.
+- Nominal invoice amounts can support a separate economic analysis, but cannot be used to infer changes in physical water consumption.
+- Sewer and stormwater billing concepts document billed services, but do not establish the property's infrastructure configuration or wastewater volumes.
+- Invoice issuance alone does not establish payment.
+
+Water consumption measurement, alternative supply arrangements, sanitation infrastructure, and wastewater management remain open evidence requirements.
 
 ## 6. Evidence quality and coverage
 
@@ -171,11 +205,11 @@ Evidence collection should progress in the following order:
 
 ## 9. Analytical readiness
 
-The current evidence supports a preliminary historical electricity baseline with defined limitations.
+The current evidence supports a preliminary historical electricity baseline, partial documentary evidence for gas, and documentary evidence of fixed water and sanitation billing, each with distinct limitations.
 
 The broader household energy and water analysis is not yet ready for complete consumption attribution, resource autonomy calculations, or intervention-performance claims.
 
-Gas, water supply, sanitation, household characteristics, building performance, and on-site systems remain subject to property-specific evidence collection.
+Gas consumption trends, physical water consumption, sanitation infrastructure, household characteristics, building performance, and on-site systems remain subject to further evidence collection and validation.
 
 This matrix provides the initial structure for progressively extending the case study as reliable documentation and measurements become available.
 
