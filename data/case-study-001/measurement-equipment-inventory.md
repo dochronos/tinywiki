@@ -1,7 +1,7 @@
 ﻿# Measurement Equipment Inventory — Case Study #001
 
-**Sprint:** 46
-**Status:** Draft
+- **Sprint:** 46
+- **Status:** Reviewed — Pending Publication
 
 ## 1. Current Equipment Availability
 

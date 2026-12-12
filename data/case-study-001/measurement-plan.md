@@ -1,8 +1,8 @@
 # Measurement Plan — Case Study #001
 
-**Sprint:** 46
-**Status:** Draft
-**Scope:** Household energy, water and utility monitoring
+- **Sprint:** 46
+- **Status:** Reviewed — Pending Publication
+- **Scope:** Household energy, water and utility monitoring
 
 ## 1. Purpose
 

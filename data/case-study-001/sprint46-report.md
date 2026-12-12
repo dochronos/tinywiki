@@ -1,8 +1,8 @@
 # Sprint 46 — Measurement Planning & Field Data Collection Design
 
-**Project:** TinyWiki — Case Study #001
-**Status:** Reviewed — Pending Publication
-**Sprint:** 46
+- **Project:** TinyWiki — Case Study #001
+- **Status:** Reviewed — Pending Publication
+- **Sprint:** 46
 
 ## 1. Objective
 
