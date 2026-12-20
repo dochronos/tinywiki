@@ -10,8 +10,8 @@ Original PDFs are not redistributed in this public package. Document IDs in the 
 
 ## Unit of observation
 
-- Consumption dataset: one row per EDEA billing period, with the associated meter-reading interval and recorded consumption.
-- `billing_period` preserves the period label printed by EDEA (for example, `05/26`). It must not be interpreted automatically as the calendar month in which the electricity was consumed.
+- Consumption dataset: one row per EDEA billing/reading period, with the associated meter-reading interval and recorded consumption.
+- `billing_period` preserves the period label printed by EDEA (for example, `05/26`). The corresponding dataset key (for example, `2026-05`) is used for data organization and must not be interpreted automatically as the calendar month in which the electricity was consumed.
 - `reading_start_date` and `reading_end_date` delimit the actual meter-reading interval associated with the recorded consumption.
 - `consumption_kwh` represents the consumption recorded over that reading interval. The interval may span calendar months and may not coincide with the billing-period label.
 - Billing dataset: one row per invoice installment.
@@ -86,7 +86,7 @@ The verification covered eight invoice documents supporting six unique metering 
 
 Installment invoices represent separate billing records, not separate consumption measurements. Their consumption values must not be added together.
 
-For billing-period label 05/26, the reviewed installment PDFs are EDEA-issued documents obtained through EDEA email communications or its website. The inventory classifies the two files as loose uploads, while corresponding PDFs are also present in the current 2026 ZIP archive. This is a file-organization and inventory-mapping discrepancy; the issuer and source of the invoices are confirmed as EDEA. It does not change the technical consistency result.
+For billing-period label 05/26 (dataset key: 2026-05), the reviewed installment PDFs are EDEA-issued documents obtained through EDEA email communications or its website. The document inventory records document IDs 74 and 77 as loose uploads, while corresponding May invoice PDFs are also present in the current 2026 ZIP archive. This is a file-organization and inventory-mapping discrepancy; the issuer and source of the invoices are confirmed as EDEA. It does not change the technical consistency result.
 
 The verification establishes consistency between the invoice's printed consumption, the arithmetic of the readings shown on the invoice, and the consolidated consumption dataset. It does not constitute an independent physical meter inspection, an assessment of meter accuracy, or an explanation of the recorded consumption levels.
 
